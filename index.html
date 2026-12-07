@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ひらがな カタカナ よみかき | なぞって、よんで、おぼえよう</title>
+<meta name="description" content="ひらがな・カタカナを なぞる・聞く・集める で覚える、就学前のお子さん向け文字練習アプリ。追加課金なし、全文字オープン。">
+<link rel="canonical" href="https://ymhrk719.github.io/hiragana-nazori/">
+<link rel="icon" type="image/png" sizes="64x64" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:title" content="ひらがな カタカナ よみかき | なぞって、よんで、おぼえよう">
+<meta property="og:description" content="ひらがな・カタカナを なぞる・聞く・集める で覚える、就学前のお子さん向け文字練習アプリ。追加課金なし、全文字オープン。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ymhrk719.github.io/hiragana-nazori/">
+<meta property="og:image" content="https://ymhrk719.github.io/hiragana-nazori/img/ogp.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ひらがな カタカナ よみかき","operatingSystem":["iOS","Android"],"applicationCategory":"EducationApplication","url":"https://ymhrk719.github.io/hiragana-nazori/","inLanguage":["ja","en"],"offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"author":{"@type":"Person","name":"Yamabuki Haruki"}}
+</script>
+<style>
+  :root{
+    --bg:#fff8ec;
+    --card:#ffffff;
+    --ink:#4a3728;
+    --ink-soft:#8a7460;
+    --accent:#e07b2a;
+    --line:#e8d9c4;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","Yu Gothic UI","Yu Gothic",sans-serif;
+    line-height:1.9;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px;}
+  h2{
+    font-size:1.4rem;text-align:center;margin:0 0 1.1em;color:var(--ink);
+  }
+  h2::after{
+    content:"";display:block;width:56px;height:3px;border-radius:2px;
+    background:var(--accent);margin:.5em auto 0;opacity:.85;
+  }
+  section{padding:52px 0 8px;}
+  p{margin:0 0 1em;}
+  ul{margin:0;padding-left:1.3em;}
+  li{line-height:1.8;}
+
+  /* ---------- hero ---------- */
+  header.hero{text-align:center;padding:56px 0 0;}
+  .hero h1{font-size:2.1rem;line-height:1.45;margin:0 0 .3em;letter-spacing:.04em;color:var(--accent);}
+  .hero .tag{color:var(--ink-soft);font-size:1.05rem;margin:0 0 1.4em;}
+  .hero .lead{max-width:640px;margin:0 auto 1.6em;text-align:left;}
+  .stores{display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap;margin:0 0 8px;}
+  .store{
+    display:inline-block;padding:10px 22px;border-radius:999px;
+    border:2px solid var(--line);background:var(--card);color:var(--ink-soft);
+    font-size:.95rem;font-weight:700;
+  }
+  .store.soon{opacity:.8;}
+  .lang{text-align:right;font-size:.9rem;padding-top:16px;}
+  .lang a{color:var(--accent);}
+  .hero .icon{
+    width:120px;height:120px;border-radius:26px;
+    box-shadow:0 8px 24px rgba(74,55,40,.18);
+  }
+  .hero .hero-img{
+    display:block;width:100%;max-width:880px;height:auto;aspect-ratio:1760/754;
+    margin:30px auto 0;
+    border-radius:18px;border:1px solid var(--line);
+    box-shadow:0 14px 40px rgba(74,55,40,.14);
+  }
+
+  /* ---------- feature rows with screenshots ---------- */
+  .feature{
+    display:grid;grid-template-columns:1fr 300px;gap:34px;align-items:center;
+    margin:0 0 44px;
+  }
+  .feature:last-child{margin-bottom:8px;}
+  .feature.flip{grid-template-columns:300px 1fr;}
+  .feature.flip .phone{order:-1;}
+  .feature h3{font-size:1.2rem;margin:0 0 .5em;color:var(--ink);}
+  .feature h3 .no{
+    display:inline-block;min-width:1.7em;height:1.7em;line-height:1.7em;text-align:center;
+    border-radius:50%;background:rgba(224,123,42,.12);border:1px solid var(--line);
+    color:var(--accent);font-size:.85em;margin-right:.45em;vertical-align:.08em;
+  }
+  .feature p{color:var(--ink-soft);font-size:.98rem;margin:0;}
+  .phone{
+    aspect-ratio:1320/2868;
+    border-radius:38px;padding:9px;
+    background:linear-gradient(160deg,#ffffff,#fdf3e3);
+    border:1px solid var(--line);
+    box-shadow:0 16px 36px rgba(74,55,40,.14);
+  }
+  .phone img{display:block;width:100%;height:100%;object-fit:contain;border-radius:30px;}
+  @media (max-width:720px){
+    .feature,.feature.flip{grid-template-columns:1fr;gap:18px;}
+    .feature.flip .phone{order:0;}
+    .phone{max-width:280px;margin:0 auto;width:100%;}
+    .feature h3{text-align:center;}
+  }
+
+  /* ---------- features ---------- */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:20px 22px;
+    box-shadow:0 2px 8px rgba(0,0,0,.05);
+  }
+  .card h3{margin:.1em 0 .5em;font-size:1.08rem;color:var(--accent);}
+  .card p{margin:0;color:var(--ink-soft);font-size:.96rem;}
+  .card li{color:var(--ink-soft);font-size:.96rem;}
+
+  /* ---------- notes / footer ---------- */
+  .notes{
+    background:rgba(224,123,42,.07);border:1px dashed var(--line);border-radius:14px;
+    padding:18px 22px;color:var(--ink-soft);font-size:.95rem;
+  }
+  .notes p:last-child{margin:0;}
+  footer{
+    text-align:center;color:var(--ink-soft);font-size:.9rem;
+    padding:44px 0 40px;margin-top:48px;border-top:1px solid var(--line);
+  }
+  footer a{color:var(--accent);}
+  footer .siblings{margin:0 0 1em;}
+  footer .siblings a{margin:0 .6em;white-space:nowrap;}
+  @media (max-width:720px){
+    .hero h1{font-size:1.8rem;}
+    section{padding:42px 0 8px;}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="lang"><a href="en.html">English</a></p>
+    <img class="icon" src="img/icon.jpg" alt="ひらがな カタカナ よみかき アプリアイコン" width="256" height="256">
+    <h1>ひらがな<br>カタカナ<br>よみかき</h1>
+    <p class="tag">なぞって、よんで、おぼえよう。</p>
+    <p class="lead">『ひらがな カタカナ よみかき』は、ひらがなとカタカナを「なぞる・聞く・集める」で覚える、就学前のお子さん向けの文字練習アプリです。追加課金は一切なく、全コンテンツが最初から使えます。</p>
+    <div class="stores">
+      <!-- 公開後に App Store のバッジ＋リンクへ差し替え -->
+      <span class="store soon">App Store： 準備中</span>
+      <!-- 公開後に Google Play のバッジ＋リンクへ差し替え -->
+      <span class="store soon">Google Play： 準備中</span>
+    </div>
+    <img class="hero-img" src="img/hero.jpg" alt="『ひらがな カタカナ よみかき』の ことばなぞり画面と ずかん画面" width="1760" height="754">
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>どんなアプリ？</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>✏️ かく（なぞり練習）</h3>
+        <ul>
+          <li>ひらがな46文字・カタカナ46文字に、濁点・半濁点・拗音・小さい「っ」まで全部入り</li>
+          <li>正しい筆順のガイドに沿ってなぞる練習。書き始めの場所と進む方向が表示されます</li>
+          <li>「おてほん」で書き方のお手本を確認できます</li>
+          <li>判定のゆるさとガイドの濃さを調整可能。ガイドは慣れると自動で薄くなる設定もあります</li>
+          <li>2〜3文字の「ことば」を順番になぞるモードもあります</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>👂 よむ（クイズ）</h3>
+        <ul>
+          <li>音声で読み上げられた文字を、3つの候補からタップして当てるクイズ</li>
+          <li>出題時は「ら、らいおんの、ら」のように、文字とことばを一緒に読み上げます</li>
+          <li>全文字ランダムのほか、行ごとに絞った出題もできます</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>📖 ずかん（コレクション）</h3>
+        <ul>
+          <li>文字を完成させるたびに集まる図鑑。1回で文字が点灯してことばが表示され、2回で単語のイラストが開き、3回でイラストがタップでぷよぷよ動きます</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>画面イメージ</h2>
+
+    <div class="feature">
+      <div>
+        <h3><span class="no">1</span>かく： ことばを なぞろう</h3>
+        <p>「みかん」のような2〜3文字のことばを、1文字ずつ順番になぞります。書き始めの場所と進む方向が表示されるので、正しい筆順でなぞれます。1文字だけの練習も、行ごと・ランダムでもできます。</p>
+      </div>
+      <div class="phone"><img src="img/shot-trace.jpg" alt="ことばモード：みかんの「み」をなぞる画面" width="640" height="1391" loading="lazy"></div>
+    </div>
+
+    <div class="feature flip">
+      <div>
+        <h3><span class="no">2</span>よむ： きいて当てるクイズ</h3>
+        <p>音声で読み上げられた文字を、3つの候補からタップして当てます。出題時は「め、めがねの、め」のように、文字とことばを一緒に読み上げるので、音と文字が結びつきます。</p>
+      </div>
+      <div class="phone"><img src="img/shot-quiz.jpg" alt="よむクイズ画面：音を聞いて正しい文字を選ぶ" width="640" height="1391" loading="lazy"></div>
+    </div>
+
+    <div class="feature">
+      <div>
+        <h3><span class="no">3</span>ずかん： あつめて育てる図鑑</h3>
+        <p>文字を完成させるたびに図鑑が育ちます。1回で文字が点灯してことばが表示され、2回で単語のイラストが開き、3回でイラストがタップでぷよぷよ動くようになります。</p>
+      </div>
+      <div class="phone"><img src="img/shot-zukan.jpg" alt="ずかん画面：集めた文字とイラストの一覧" width="640" height="1391" loading="lazy"></div>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>保護者の方へ</h2>
+    <div class="notes">
+      <p>・対象は就学前のお子さまです。アカウント登録は不要で、アプリ内に課金要素はありません。</p>
+      <p>・追加課金（アプリ内課金）は一切なく、全コンテンツが最初から使えます。</p>
+      <p>・広告は画面下のバナー広告のみ。子ども向けの設定（パーソナライズなし・レーティングG相当）で配信されます。</p>
+      <p>・アプリが個人情報を収集することはありません。学習の進み具合や設定は、端末内にのみ保存されます。</p>
+      <p>・読み上げには端末の音声合成を使います。マイクは使用しません。</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="siblings">
+      <a href="https://ymhrk719.github.io/">Yamabuki Haruki のアプリ</a>
+      <a href="https://ymhrk719.github.io/hanafuda-koikoi/">花札 こいこい</a>
+      <a href="https://ymhrk719.github.io/kinoko-naani/">きのこ なあに？</a>
+      <a href="https://ymhrk719.github.io/kurage-naani/">くらげ なあに？</a>
+    </p>
+    <p><a href="privacy-policy.html">プライバシーポリシー</a></p>
+    <p>© 2026 Yamabuki Haruki</p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hiragana Katakana Yomikaki | Trace, Read, Collect Kana</title>
+<meta name="description" content="A kana practice app for young children: trace hiragana and katakana, take listening quizzes, and collect characters in a picture book. No in-app purchases.">
+<link rel="canonical" href="https://ymhrk719.github.io/hiragana-nazori/en.html">
+<link rel="icon" type="image/png" sizes="64x64" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:title" content="Hiragana Katakana Yomikaki | Trace, Read, Collect Kana">
+<meta property="og:description" content="A kana practice app for young children: trace hiragana and katakana, take listening quizzes, and collect characters in a picture book. No in-app purchases.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ymhrk719.github.io/hiragana-nazori/en.html">
+<meta property="og:image" content="https://ymhrk719.github.io/hiragana-nazori/img/ogp-en.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Hiragana Katakana Yomikaki","operatingSystem":["iOS","Android"],"applicationCategory":"EducationApplication","url":"https://ymhrk719.github.io/hiragana-nazori/","inLanguage":["ja","en"],"offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"author":{"@type":"Person","name":"Yamabuki Haruki"}}
+</script>
+<style>
+  :root{
+    --bg:#fff8ec;
+    --card:#ffffff;
+    --ink:#4a3728;
+    --ink-soft:#8a7460;
+    --accent:#e07b2a;
+    --line:#e8d9c4;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","Yu Gothic UI","Yu Gothic",sans-serif;
+    line-height:1.9;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px;}
+  h2{
+    font-size:1.4rem;text-align:center;margin:0 0 1.1em;color:var(--ink);
+  }
+  h2::after{
+    content:"";display:block;width:56px;height:3px;border-radius:2px;
+    background:var(--accent);margin:.5em auto 0;opacity:.85;
+  }
+  section{padding:52px 0 8px;}
+  p{margin:0 0 1em;}
+  ul{margin:0;padding-left:1.3em;}
+  li{line-height:1.8;}
+
+  /* ---------- hero ---------- */
+  header.hero{text-align:center;padding:56px 0 0;}
+  .hero h1{font-size:2.1rem;line-height:1.45;margin:0 0 .3em;letter-spacing:.04em;color:var(--accent);}
+  .hero .tag{color:var(--ink-soft);font-size:1.05rem;margin:0 0 1.4em;}
+  .hero .lead{max-width:640px;margin:0 auto 1.6em;text-align:left;}
+  .stores{display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap;margin:0 0 8px;}
+  .store{
+    display:inline-block;padding:10px 22px;border-radius:999px;
+    border:2px solid var(--line);background:var(--card);color:var(--ink-soft);
+    font-size:.95rem;font-weight:700;
+  }
+  .store.soon{opacity:.8;}
+  .lang{text-align:right;font-size:.9rem;padding-top:16px;}
+  .lang a{color:var(--accent);}
+  .hero .icon{
+    width:120px;height:120px;border-radius:26px;
+    box-shadow:0 8px 24px rgba(74,55,40,.18);
+  }
+  .hero .hero-img{
+    display:block;width:100%;max-width:880px;height:auto;aspect-ratio:1760/754;
+    margin:30px auto 0;
+    border-radius:18px;border:1px solid var(--line);
+    box-shadow:0 14px 40px rgba(74,55,40,.14);
+  }
+
+  /* ---------- feature rows with screenshots ---------- */
+  .feature{
+    display:grid;grid-template-columns:1fr 300px;gap:34px;align-items:center;
+    margin:0 0 44px;
+  }
+  .feature:last-child{margin-bottom:8px;}
+  .feature.flip{grid-template-columns:300px 1fr;}
+  .feature.flip .phone{order:-1;}
+  .feature h3{font-size:1.2rem;margin:0 0 .5em;color:var(--ink);}
+  .feature h3 .no{
+    display:inline-block;min-width:1.7em;height:1.7em;line-height:1.7em;text-align:center;
+    border-radius:50%;background:rgba(224,123,42,.12);border:1px solid var(--line);
+    color:var(--accent);font-size:.85em;margin-right:.45em;vertical-align:.08em;
+  }
+  .feature p{color:var(--ink-soft);font-size:.98rem;margin:0;}
+  .phone{
+    aspect-ratio:1320/2868;
+    border-radius:38px;padding:9px;
+    background:linear-gradient(160deg,#ffffff,#fdf3e3);
+    border:1px solid var(--line);
+    box-shadow:0 16px 36px rgba(74,55,40,.14);
+  }
+  .phone img{display:block;width:100%;height:100%;object-fit:contain;border-radius:30px;}
+  @media (max-width:720px){
+    .feature,.feature.flip{grid-template-columns:1fr;gap:18px;}
+    .feature.flip .phone{order:0;}
+    .phone{max-width:280px;margin:0 auto;width:100%;}
+    .feature h3{text-align:center;}
+  }
+
+  /* ---------- features ---------- */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:20px 22px;
+    box-shadow:0 2px 8px rgba(0,0,0,.05);
+  }
+  .card h3{margin:.1em 0 .5em;font-size:1.08rem;color:var(--accent);}
+  .card p{margin:0;color:var(--ink-soft);font-size:.96rem;}
+  .card li{color:var(--ink-soft);font-size:.96rem;}
+
+  /* ---------- notes / footer ---------- */
+  .notes{
+    background:rgba(224,123,42,.07);border:1px dashed var(--line);border-radius:14px;
+    padding:18px 22px;color:var(--ink-soft);font-size:.95rem;
+  }
+  .notes p:last-child{margin:0;}
+  footer{
+    text-align:center;color:var(--ink-soft);font-size:.9rem;
+    padding:44px 0 40px;margin-top:48px;border-top:1px solid var(--line);
+  }
+  footer a{color:var(--accent);}
+  footer .siblings{margin:0 0 1em;}
+  footer .siblings a{margin:0 .6em;white-space:nowrap;}
+  @media (max-width:720px){
+    .hero h1{font-size:1.8rem;}
+    section{padding:42px 0 8px;}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="lang"><a href="index.html">日本語</a></p>
+    <img class="icon" src="img/icon.jpg" alt="Hiragana Katakana Yomikaki app icon" width="256" height="256">
+    <h1>Hiragana Katakana Yomikaki</h1>
+    <p class="tag">Trace, read, collect kana.</p>
+    <p class="lead">Hiragana Katakana Yomikaki is a kana practice app for young children learning Japanese letters. Children trace characters, listen and answer quizzes, and collect each character in a picture book. There are no in-app purchases — every character is unlocked from the start.</p>
+    <div class="stores">
+      <!-- Replace with App Store badge + link after release -->
+      <span class="store soon">App Store: Coming soon</span>
+      <!-- Replace with Google Play badge + link after release -->
+      <span class="store soon">Google Play: Coming soon</span>
+    </div>
+    <img class="hero-img" src="img/hero-en.jpg" alt="Word tracing and picture book screens of Hiragana Katakana Yomikaki" width="1760" height="754">
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>About the app</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>✏️ WRITE — Tracing practice</h3>
+        <ul>
+          <li>All 46 hiragana and 46 katakana, plus dakuten, handakuten, combo sounds (yoon), and the small tsu</li>
+          <li>Trace along guides that show the correct stroke order, where each stroke starts, and which direction it moves</li>
+          <li>Watch how to write with the Otehon (show me) model</li>
+          <li>Adjustable tracing tolerance and guide strength; guides can fade automatically with practice</li>
+          <li>Word mode: trace short 2–3 character words one letter at a time</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>👂 READ — Listening quiz</h3>
+        <ul>
+          <li>Listen to the spoken character and tap the right one out of three choices</li>
+          <li>Each question is read aloud with a word, like "ra — the ra in raion (lion) — ra"</li>
+          <li>Play with all characters at random, or focus on a single row</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>📖 COLLECT — Picture book</h3>
+        <ul>
+          <li>Completed characters fill up your picture book: the first completion lights the character up and shows its word, the second reveals the word's illustration, and the third makes the illustration jiggle when tapped</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Screenshots</h2>
+
+    <div class="feature">
+      <div>
+        <h3><span class="no">1</span>WRITE — Trace words</h3>
+        <p>In Word mode, children trace short 2–3 character words one letter at a time. The guides show where each stroke starts and which direction it moves, so they can follow the correct stroke order. Single characters can be practiced by row or at random, too.</p>
+      </div>
+      <div class="phone"><img src="img/shot-trace.jpg" alt="Word mode: tracing the first letter of mikan (mandarin orange)" width="640" height="1391" loading="lazy"></div>
+    </div>
+
+    <div class="feature flip">
+      <div>
+        <h3><span class="no">2</span>READ — Listening quiz</h3>
+        <p>Listen to the spoken character and tap the right one out of three choices. Each question is read aloud with a word — like "me, the me in megane (glasses), me" — connecting the sound to the letter.</p>
+      </div>
+      <div class="phone"><img src="img/shot-quiz.jpg" alt="Reading quiz: listen and choose the correct character" width="640" height="1391" loading="lazy"></div>
+    </div>
+
+    <div class="feature">
+      <div>
+        <h3><span class="no">3</span>COLLECT — A picture book that grows</h3>
+        <p>Every completed character grows the picture book: the first completion lights the character up and shows its word, the second reveals the word's illustration, and the third makes the illustration jiggle when tapped.</p>
+      </div>
+      <div class="phone"><img src="img/shot-zukan.jpg" alt="Picture book: collected characters and illustrations" width="640" height="1391" loading="lazy"></div>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>For parents</h2>
+    <div class="notes">
+      <p>・Made for preschool children. No account sign-up is needed, and the app has no in-app purchases.</p>
+      <p>・Ads are a single banner at the bottom of the screen, served with child-directed settings (non-personalized, G-rated content).</p>
+      <p>・The app does not collect personal information. Learning progress and settings are stored only on the device.</p>
+      <p>・Reading aloud uses the device's text-to-speech feature. The microphone is never used.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="siblings">
+      <a href="https://ymhrk719.github.io/">Apps by Yamabuki Haruki</a>
+      <a href="https://ymhrk719.github.io/hanafuda-koikoi/">Hanafuda Koikoi</a>
+      <a href="https://ymhrk719.github.io/kinoko-naani/">Kinoko Naani?</a>
+      <a href="https://ymhrk719.github.io/kurage-naani/">Kurage Naani?</a>
+    </p>
+    <p><a href="privacy-policy.html">Privacy Policy</a></p>
+    <p>© 2026 Yamabuki Haruki</p>
+  </div>
+</footer>
+
+</body>
+</html>
